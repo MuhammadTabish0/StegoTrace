@@ -43,7 +43,7 @@ Traditional **spatial-domain LSB steganography** fails completely in this threat
 ## 3. Project Structure
 
 ```text
-├── app.py                        # Minimal 2-view Streamlit app (Demo, Workspace)
+├── app.py                        # Minimal Streamlit workspace (Protect, Trace, History)
 ├── requirements.txt              # Minimal portable Python dependencies
 ├── README.md                     # Documentation, architecture & viva guide
 ├── stegotrace/
