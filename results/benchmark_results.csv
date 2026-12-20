@@ -1,0 +1,43 @@
+asset,attack,category,strength,dwt_psnr_db,dwt_ssim,dwt_verified,dwt_ber_pct,dwt_rs_fixed,lsb_psnr_db,lsb_ssim,lsb_verified,lsb_ber_pct
+Executive Merger Slide (Light Document),Lossless PNG,Control,28.0,41.61,0.9789,True,0.0,0,83.16,1.0,True,0.0
+Executive Merger Slide (Light Document),JPEG Q90,Compression,28.0,41.61,0.9789,True,0.0,0,83.16,1.0,False,48.05
+Executive Merger Slide (Light Document),JPEG Q75,Compression,28.0,41.61,0.9789,True,0.0,0,83.16,1.0,False,47.66
+Executive Merger Slide (Light Document),JPEG Q60,Compression,28.0,41.61,0.9789,True,0.0,0,83.16,1.0,False,50.39
+Executive Merger Slide (Light Document),JPEG Q50,Compression,28.0,41.61,0.9789,True,0.0,0,83.16,1.0,False,49.61
+Executive Merger Slide (Light Document),Resize 75%,Scaling,28.0,41.61,0.9789,True,0.0,0,83.16,1.0,False,51.95
+Executive Merger Slide (Light Document),Resize 50%,Scaling,28.0,41.61,0.9789,True,0.0,0,83.16,1.0,False,51.56
+Executive Merger Slide (Light Document),Upscale 125%,Scaling,28.0,41.61,0.9789,True,0.0,0,83.16,1.0,False,45.7
+Executive Merger Slide (Light Document),Gaussian Noise (σ=6),Noise,28.0,41.61,0.9789,True,0.0,0,83.16,1.0,False,41.8
+Executive Merger Slide (Light Document),Gaussian Noise (σ=10),Noise,28.0,41.61,0.9789,True,0.0,0,83.16,1.0,False,49.61
+Executive Merger Slide (Light Document),Gaussian Blur (r=1.0),Filter,28.0,41.61,0.9789,True,0.0,0,83.16,1.0,True,0.39
+Executive Merger Slide (Light Document),Brightness +12% / Contrast +15%,Tone,28.0,41.61,0.9789,False,7.03,0,83.16,1.0,False,45.31
+Executive Merger Slide (Light Document),Screenshot (85% + JPEG Q80),Combined,28.0,41.61,0.9789,True,0.0,0,83.16,1.0,False,47.66
+Executive Merger Slide (Light Document),Social Media (75% + Tone + Q70),Combined,28.0,41.61,0.9789,True,0.0,0,83.16,1.0,False,47.27
+Crypto-Enclave Blueprint (Dark Schematic),Lossless PNG,Control,28.0,40.81,0.973,True,0.0,0,82.85,1.0,True,0.0
+Crypto-Enclave Blueprint (Dark Schematic),JPEG Q90,Compression,28.0,40.81,0.973,True,0.0,0,82.85,1.0,False,50.0
+Crypto-Enclave Blueprint (Dark Schematic),JPEG Q75,Compression,28.0,40.81,0.973,True,0.0,0,82.85,1.0,False,48.83
+Crypto-Enclave Blueprint (Dark Schematic),JPEG Q60,Compression,28.0,40.81,0.973,True,0.0,0,82.85,1.0,False,49.61
+Crypto-Enclave Blueprint (Dark Schematic),JPEG Q50,Compression,28.0,40.81,0.973,True,0.0,0,82.85,1.0,False,44.92
+Crypto-Enclave Blueprint (Dark Schematic),Resize 75%,Scaling,28.0,40.81,0.973,True,0.0,0,82.85,1.0,False,50.0
+Crypto-Enclave Blueprint (Dark Schematic),Resize 50%,Scaling,28.0,40.81,0.973,True,0.0,0,82.85,1.0,False,51.17
+Crypto-Enclave Blueprint (Dark Schematic),Upscale 125%,Scaling,28.0,40.81,0.973,True,0.0,0,82.85,1.0,False,50.0
+Crypto-Enclave Blueprint (Dark Schematic),Gaussian Noise (σ=6),Noise,28.0,40.81,0.973,True,0.0,0,82.85,1.0,False,41.8
+Crypto-Enclave Blueprint (Dark Schematic),Gaussian Noise (σ=10),Noise,28.0,40.81,0.973,True,0.0,0,82.85,1.0,False,50.0
+Crypto-Enclave Blueprint (Dark Schematic),Gaussian Blur (r=1.0),Filter,28.0,40.81,0.973,True,0.0,0,82.85,1.0,True,2.34
+Crypto-Enclave Blueprint (Dark Schematic),Brightness +12% / Contrast +15%,Tone,28.0,40.81,0.973,True,0.0,0,82.85,1.0,False,43.36
+Crypto-Enclave Blueprint (Dark Schematic),Screenshot (85% + JPEG Q80),Combined,28.0,40.81,0.973,True,0.0,0,82.85,1.0,False,53.52
+Crypto-Enclave Blueprint (Dark Schematic),Social Media (75% + Tone + Q70),Combined,28.0,40.81,0.973,True,0.0,0,82.85,1.0,False,53.52
+Hardware Prototype Photo (Continuous Tone),Lossless PNG,Control,28.0,42.83,0.9737,True,0.0,0,82.91,1.0,True,0.0
+Hardware Prototype Photo (Continuous Tone),JPEG Q90,Compression,28.0,42.83,0.9737,True,0.0,0,82.91,1.0,False,47.66
+Hardware Prototype Photo (Continuous Tone),JPEG Q75,Compression,28.0,42.83,0.9737,True,0.0,0,82.91,1.0,False,56.64
+Hardware Prototype Photo (Continuous Tone),JPEG Q60,Compression,28.0,42.83,0.9737,True,0.0,0,82.91,1.0,False,48.44
+Hardware Prototype Photo (Continuous Tone),JPEG Q50,Compression,28.0,42.83,0.9737,True,0.0,0,82.91,1.0,False,49.22
+Hardware Prototype Photo (Continuous Tone),Resize 75%,Scaling,28.0,42.83,0.9737,True,0.0,0,82.91,1.0,False,54.3
+Hardware Prototype Photo (Continuous Tone),Resize 50%,Scaling,28.0,42.83,0.9737,True,0.0,0,82.91,1.0,False,49.61
+Hardware Prototype Photo (Continuous Tone),Upscale 125%,Scaling,28.0,42.83,0.9737,True,0.0,0,82.91,1.0,False,53.52
+Hardware Prototype Photo (Continuous Tone),Gaussian Noise (σ=6),Noise,28.0,42.83,0.9737,True,0.0,0,82.91,1.0,False,42.58
+Hardware Prototype Photo (Continuous Tone),Gaussian Noise (σ=10),Noise,28.0,42.83,0.9737,True,0.0,0,82.91,1.0,False,52.73
+Hardware Prototype Photo (Continuous Tone),Gaussian Blur (r=1.0),Filter,28.0,42.83,0.9737,True,0.0,0,82.91,1.0,False,22.27
+Hardware Prototype Photo (Continuous Tone),Brightness +12% / Contrast +15%,Tone,28.0,42.83,0.9737,True,0.0,0,82.91,1.0,False,46.09
+Hardware Prototype Photo (Continuous Tone),Screenshot (85% + JPEG Q80),Combined,28.0,42.83,0.9737,True,0.0,0,82.91,1.0,False,49.61
+Hardware Prototype Photo (Continuous Tone),Social Media (75% + Tone + Q70),Combined,28.0,42.83,0.9737,True,0.0,0,82.91,1.0,False,44.53
