@@ -58,6 +58,7 @@ Traditional **spatial-domain LSB steganography** fails completely in this threat
 ├── scripts/
 │   └── run_benchmark.py          # Reproducible CLI benchmark exporting CSV & JSON tables
 ├── StegoTrace_Presentation.pdf   # 10-slide 16:9 project presentation PDF
+├── StegoTrace_Brochure.pdf       # Print-ready 2-page A4 tri-fold product brochure PDF
 └── tests/
     └── test_stegotrace.py        # Automated unittest suite (RS, crypto, DWT, attacks, DB)
 ```
