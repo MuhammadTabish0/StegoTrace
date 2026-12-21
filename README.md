@@ -57,12 +57,7 @@ Traditional **spatial-domain LSB steganography** fails completely in this threat
 │   └── sample_assets.py          # Procedural confidential slide, blueprint & prototype photo
 ├── scripts/
 │   └── run_benchmark.py          # Reproducible CLI benchmark exporting CSV & JSON tables
-├── presentation/
-│   ├── StegoTrace_Presentation.html # Single self-contained HTML (double-click to open, no server)
-│   ├── StegoTrace_Presentation.pdf  # Exact 16:9 (1920x1080) 10-slide exported PDF
-│   ├── build_standalone.py          # Bundles modular src/ + CSS + Chart.js + assets into 1 HTML file
-│   ├── export_pdf.py                # Reproducible headless Edge -> PDF exporter
-│   └── index.html                   # Modular development entry point
+├── StegoTrace_Presentation.pdf   # 10-slide 16:9 project presentation PDF
 └── tests/
     └── test_stegotrace.py        # Automated unittest suite (RS, crypto, DWT, attacks, DB)
 ```
@@ -84,16 +79,6 @@ streamlit run app.py
 ### Run the Automated Test Suite
 ```bash
 python -m unittest discover -s tests -v
-```
-
-### Open the Interactive Web Presentation (1920×1080)
-Just double-click `presentation/StegoTrace_Presentation.html` in any browser (works completely offline over `file://` — no server required).
-- Controls: Scroll / Arrow keys / Space, `G` = slide grid, `N` = speaker notes, `F` = fullscreen.
-
-### Rebuild Single HTML & Re-Export PDF
-```bash
-python presentation/build_standalone.py
-python presentation/export_pdf.py
 ```
 
 ### Run the CLI Robustness Benchmark (for Report Tables)
