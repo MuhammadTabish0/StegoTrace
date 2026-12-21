@@ -6,6 +6,6 @@ venv/
 dist/
 build/
 *.egg-info/
-data/
+/data/
 .DS_Store
 Thumbs.db

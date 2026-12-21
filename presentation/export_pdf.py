@@ -8,7 +8,6 @@ from __future__ import annotations
 
 import functools
 import http.server
-import socketserver
 import subprocess
 import sys
 import threading
@@ -40,10 +39,11 @@ def export_presentation_pdf(
     presentation_dir: Path,
     output_pdf: Path,
     preview_dir: Path | None = None,
+    expected_pages: int = 10,
 ) -> Path:
     browser = find_browser()
     handler = functools.partial(_QuietHandler, directory=str(presentation_dir))
-    server = socketserver.TCPServer(("127.0.0.1", 0), handler)
+    server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), handler)
     port = server.server_address[1]
     thread = threading.Thread(target=server.serve_forever, daemon=True)
     thread.start()
@@ -58,7 +58,7 @@ def export_presentation_pdf(
             "--no-first-run",
             "--no-default-browser-check",
             "--no-pdf-header-footer",
-            "--virtual-time-budget=6000",
+            "--virtual-time-budget=10000",
             "--window-size=1920,1080",
             f"--print-to-pdf={output_pdf}",
             url,
@@ -71,7 +71,8 @@ def export_presentation_pdf(
         server.server_close()
 
     doc = fitz.open(output_pdf)
-    print(f"Exported PDF: {output_pdf} ({len(doc)} pages)")
+    page_count = len(doc)
+    print(f"Exported PDF: {output_pdf} ({page_count} pages)")
     for i, page in enumerate(doc):
         rect = page.rect
         print(f"  Page {i + 1:02d}: {rect.width:.1f} x {rect.height:.1f} pt (ratio {rect.width / rect.height:.3f})")
@@ -80,6 +81,8 @@ def export_presentation_pdf(
             pix = page.get_pixmap(matrix=fitz.Matrix(0.75, 0.75))
             pix.save(preview_dir / f"slide_{i + 1:02d}.png")
     doc.close()
+    if page_count != expected_pages:
+        raise RuntimeError(f"Expected {expected_pages} PDF pages, got {page_count}")
     return output_pdf
 
 
