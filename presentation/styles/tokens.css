@@ -1,0 +1,58 @@
+/* Design Tokens — Architectural Editorial Minimalism
+ * Synthesized from:
+ *  - Canva EAG7jzU_VEU (Black & Gray Bold Creative Portfolio)
+ *  - Pinterest 1008102697846951940 (Warm Stone + Slate-Sage Business Editorial)
+ *  - Pinterest 910219774730167922 (Gallery White + Warm Sand Minimal Pitch Deck)
+ */
+:root {
+  /* Fixed 16:9 Presentation Stage */
+  --stage-w: 1920px;
+  --stage-h: 1080px;
+
+  /* Editorial Surface Palette */
+  --bg-viewport: #19191b;
+  --bg-paper: #f9f8f6;          /* Gallery alabaster white */
+  --bg-white: #ffffff;          /* Pure gallery card */
+  --bg-stone-1: #f0ede8;        /* Light warm stone */
+  --bg-stone-2: #e3ddd5;        /* Medium warm greige */
+  --bg-stone-3: #cfc8be;        /* Deeper architectural taupe */
+  --bg-stone-4: #8c8780;        /* Warm mid-gray */
+  --bg-ink: #141517;            /* Bold charcoal black (Canva portfolio anchor) */
+  --bg-ink-soft: #222428;       /* Elevated charcoal */
+
+  /* Signature Disciplined Accents */
+  --accent-sage: #3f5a5c;       /* Architectural slate-sage (StegoTrace verified) */
+  --accent-sage-light: #e6efef; /* Soft sage tint */
+  --accent-sage-mid: #537577;
+  --accent-rust: #b5493a;       /* Editorial terracotta (LSB failure contrast) */
+  --accent-rust-light: #faecea;
+
+  /* Typography Ink Hierarchy */
+  --text-ink: #141517;
+  --text-body: #3e4046;
+  --text-muted: #767570;
+  --text-on-dark: #f7f6f3;
+  --text-on-dark-muted: #a6a49f;
+
+  /* Hairlines */
+  --line-subtle: rgba(20, 21, 23, 0.10);
+  --line-strong: rgba(20, 21, 23, 0.22);
+  --line-dark: rgba(255, 255, 255, 0.14);
+
+  /* Typography Families */
+  --font-display: "Space Grotesk", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", Consolas, monospace;
+
+  /* Layout Rhythm */
+  --pad-x: 92px;
+  --pad-y: 70px;
+  --radius-lg: 18px;
+  --radius-md: 12px;
+  --radius-sm: 6px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-slide: 540ms;
+}

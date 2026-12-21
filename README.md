@@ -57,6 +57,11 @@ Traditional **spatial-domain LSB steganography** fails completely in this threat
 │   └── sample_assets.py          # Procedural confidential slide, blueprint & prototype photo
 ├── scripts/
 │   └── run_benchmark.py          # Reproducible CLI benchmark exporting CSV & JSON tables
+├── presentation/
+│   ├── index.html                # Interactive 1920x1080 web presentation (WebGL, SVG, Chart.js)
+│   ├── StegoTrace_Presentation.pdf # Exact 16:9 (1920x1080) 10-slide exported PDF
+│   ├── export_pdf.py             # Reproducible headless Edge -> PDF exporter
+│   └── run_presentation.bat      # One-click local presentation launcher
 └── tests/
     └── test_stegotrace.py        # Automated unittest suite (RS, crypto, DWT, attacks, DB)
 ```
@@ -78,6 +83,18 @@ streamlit run app.py
 ### Run the Automated Test Suite
 ```bash
 python -m unittest discover -s tests -v
+```
+
+### Run the Interactive Web Presentation (1920×1080)
+```bash
+cd presentation
+python -m http.server 8080
+# Open http://localhost:8080 (scroll, arrows, G = overview, N = speaker notes, F = fullscreen)
+```
+
+### Re-Export the Presentation to PDF
+```bash
+python presentation/export_pdf.py
 ```
 
 ### Run the CLI Robustness Benchmark (for Report Tables)

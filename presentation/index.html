@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StegoTrace — Presentation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/layout.css" />
+  <link rel="stylesheet" href="styles/slides.css" />
+  <script src="vendor/chart.umd.min.js" defer></script>
+  <script type="module" src="src/main.js"></script>
+</head>
+<body>
+  <div id="viewport-shell">
+    <main id="stage" aria-label="StegoTrace 1920x1080 Presentation">
+      <canvas id="webgl-bg" aria-hidden="true"></canvas>
+      <div class="progress-track" aria-hidden="true">
+        <div id="progress-fill" class="progress-fill"></div>
+      </div>
+      <div id="deck"></div>
+    </main>
+  </div>
+
+  <!-- Quiet Presenter HUD -->
+  <nav class="hud" aria-label="Presentation Controls">
+    <button id="btn-prev" class="hud-btn" title="Previous Slide (Up / Left)"></button>
+    <span id="hud-counter" class="hud-counter">01 / 10</span>
+    <button id="btn-next" class="hud-btn" title="Next Slide (Down / Right / Space)"></button>
+    <button id="btn-overview" class="hud-btn" title="Slide Overview (G)"></button>
+    <button id="btn-notes" class="hud-btn" title="Speaker Notes (N)"></button>
+    <button id="btn-fs" class="hud-btn" title="Fullscreen (F)"></button>
+  </nav>
+
+  <!-- Speaker Notes Drawer -->
+  <aside id="notes-drawer" class="notes-drawer" aria-label="Speaker Notes">
+    <div class="notes-label">Speaker Notes · Press N to hide</div>
+    <p id="notes-text" class="notes-text"></p>
+  </aside>
+
+  <!-- Slide Overview Modal -->
+  <div id="overview-modal" class="overview-modal" role="dialog" aria-label="All Slides">
+    <div class="overview-head">
+      <h2>All Slides · Click any slide to jump</h2>
+      <button id="btn-close-overview" class="hud-btn">Close (Esc)</button>
+    </div>
+    <div id="overview-grid" class="overview-grid"></div>
+  </div>
+</body>
+</html>
